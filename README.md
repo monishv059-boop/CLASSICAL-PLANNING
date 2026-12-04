@@ -9,7 +9,7 @@
 </ol>
 
 # Example - 1
-```
+``` python 
 initial_state = {'A': 'Table', 'B': 'Table'}
 goal_state = {'A': 'B', 'B': 'Table'}
 
@@ -213,8 +213,14 @@ print("\nExample 2:")
 print("Plan:", plan)
 ~~~
 Output:
+
+
 <img width="345" height="101" alt="image" src="https://github.com/user-attachments/assets/8a7495a4-02ab-4801-a69c-4bf12316dae6" />
 
+
+
 Result:
+
+
 Thus the program has bee executed successfully.
 
